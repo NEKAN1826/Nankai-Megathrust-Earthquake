@@ -419,7 +419,18 @@ main {
     h1 {
       color: white;
       text-transform: uppercase;
-      margin: 80px auto;
+      margin: 30px auto;
+      width: 80%;
+      @media (width > 1200px) {
+        width: 70%;
+      }
+    }
+    p {
+      color: var(--off-white);
+      font-weight: 600;
+      font-size: large;
+      animation: unset;
+      margin: 0 auto;
       width: 80%;
       @media (width > 1200px) {
         width: 70%;
