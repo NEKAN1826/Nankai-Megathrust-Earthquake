@@ -199,6 +199,9 @@ body section {
   display: flex;
   flex-direction: column;
   align-content: center;
+  & a {
+    color: var(--secondary);
+  }
 }
 
 .video-wrapper {
