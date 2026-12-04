@@ -9,11 +9,6 @@
 }
 
 @font-face {
-  font-family: FjallaOne;
-  src: local("FjallaOne"), url(../fonts/FjallaOne-Regular.ttf);
-}
-
-@font-face {
   font-family: Anton;
   src: local("Anton"), url(../fonts/Anton-Regular.ttf);
 }
@@ -23,6 +18,7 @@
   --primary-saturated: hsl(from var(--primary) h 85% l);
   --primary-light: #8392a3;
   --secondary: #a33d34;
+  --secondary-bright: hsl(from var(--secondary) h s 60%);
   --off-white: #f0f0f0;
 }
 
@@ -59,7 +55,7 @@ body section {
   color: var(--off-white);
   font-weight: 500;
   a {
-    color: var(--secondary);
+    color: var(--secondary-bright);
     font-weight: 600;
   }
   a:hover {
