@@ -336,6 +336,8 @@ main {
     background-color: var(--section-bg-color);
     background-image: url(../textures/cream-paper.png);
     padding: 30px 15px;
+    overflow-x: clip;
+    overflow-y: visible;
   }
   & > section:first-of-type {
     padding-top: 60px;
@@ -575,6 +577,9 @@ main {
   @media (width < 750px) {
     .burger-button img.open {
       display: inline;
+    }
+    li a {
+      opacity: 0;
     }
   }
 }
