@@ -22,6 +22,10 @@
   --off-white: #f0f0f0;
 }
 
+html {
+  overflow-x: clip;
+}
+
 body main,
 body section {
   max-width: 100%;
