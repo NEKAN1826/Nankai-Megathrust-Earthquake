@@ -24,7 +24,7 @@
 
 body main,
 body section {
-  max-width: 100vw;
+  max-width: 100%;
 }
 
 #intro {
@@ -168,7 +168,7 @@ body section {
   content: "";
   z-index: -1;
   height: 100%;
-  width: 100svw;
+  width: 100%;
   position: absolute;
   left: 0;
   top: 0;
@@ -525,7 +525,7 @@ main {
   position: fixed;
   top: 0;
   z-index: 1100;
-  width: 100svw;
+  width: 100%;
   background-color: hsl(from var(--primary) h s l / 90%);
   .burger-button img {
     display: none;
